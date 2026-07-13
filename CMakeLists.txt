@@ -8,6 +8,6 @@ add_executable(LVBMS
         App/main.c
         App/interface.c
         Driver/adbms.c
-        Driver/can.c
-        Driver/i2c.c
-        Driver/spi.c)
+        Driver/Protocols/can.c
+        Driver/Protocols/i2c.c
+        Driver/Protocols/spi.c)
